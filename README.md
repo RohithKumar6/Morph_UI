@@ -1,5 +1,5 @@
 # Morph_UI
-# 🧬 MorphUI: The Living, Breathing Website
+# 💻 MorphUI: The Living, Breathing Website
 
 > **The Best UI/UX & AI Innovation**
 > *A website that evolves based on user interaction using Darwinian Genetic Algorithms.*
